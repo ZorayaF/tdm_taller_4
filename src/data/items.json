@@ -1,0 +1,211 @@
+[
+  {
+    "name": "Fiddlesticks",
+    "description": "The ancient fear",
+    "id": 2,
+    "classes": "Specialist",
+    "difficulty": "Intermediate_Plus",
+    "role": "Jungle",
+    "range": "Ranged",
+    "resourceType": "Flow",
+    "baseMana": "500"
+  },
+  {
+    "name": "Galio",
+    "description": "The colossus",
+    "id": 3,
+    "classes": "Warden",
+    "difficulty": "Novice",
+    "role": "Middle,Support",
+    "range": "Melee",
+    "resourceType": "Mana",
+    "baseMana": "500"
+  },
+  {
+    "name": "Yone",
+    "description": "The unforgotten",
+    "id": 4,
+    "classes": "Assassin Skirmisher",
+    "difficulty": "Advanced",
+    "role": "Top,Middle",
+    "range": "Melee",
+    "resourceType": "Flow",
+    "baseMana": "500"
+  },
+  {
+    "name": "Anivia",
+    "description": "The cryophoenix",
+    "id": 5,
+    "classes": "Battlemage",
+    "difficulty": "Intermediate_Plus",
+    "role": "Middle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "495"
+  },
+  {
+    "name": "Veigar",
+    "description": "The tiny master of evil",
+    "id": 6,
+    "classes": "Burst",
+    "difficulty": "Novice",
+    "role": "Middle,Support",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "490"
+  },
+  {
+    "name": "Vex",
+    "description": "The gloomist",
+    "id": 7,
+    "classes": "Burst",
+    "difficulty": "Intermediate",
+    "role": "Middle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "490"
+  },
+  {
+    "name": "Hwei",
+    "description": "The visionary",
+    "id": 8,
+    "classes": "Artillery",
+    "difficulty": "Advanced",
+    "role": "Middle,Support",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "480"
+  },
+  {
+    "name": "Lux",
+    "description": "The lady of luminosity",
+    "id": 9,
+    "classes": "Burst Artillery",
+    "difficulty": "Novice",
+    "role": "Middle,Support",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "480"
+  },
+  {
+    "name": "Syndra",
+    "description": "The dark sovereign",
+    "id": 10,
+    "classes": "Burst",
+    "difficulty": "Advanced",
+    "role": "Middle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "480"
+  },
+  {
+    "name": "Ziggs",
+    "description": "The hexplosives expert",
+    "id": 11,
+    "classes": "Artillery",
+    "difficulty": "Novice",
+    "role": "Bottom,Middle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "480"
+  },
+  {
+    "name": "Aurora",
+    "description": "The witch between worlds",
+    "id": 12,
+    "classes": "Mage Assassin",
+    "difficulty": "Advanced",
+    "role": "Middle,Support",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "475"
+  },
+  {
+    "name": "Lissandra",
+    "description": "The ice witch",
+    "id": 13,
+    "classes": "Burst",
+    "difficulty": "Intermediate",
+    "role": "Middle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "475"
+  },
+  {
+    "name": "Taliyah",
+    "description": "The stoneweaver",
+    "id": 14,
+    "classes": "Battlemage",
+    "difficulty": "Intermediate_Plus",
+    "role": "Jungle,Middle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "470"
+  },
+  {
+    "name": "Brand",
+    "description": "The burning vengeance",
+    "id": 15,
+    "classes": "Burst",
+    "difficulty": "Novice",
+    "role": "Jungle,Support,Middle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "469"
+  },
+  {
+    "name": "Vel'koz",
+    "description": "The eye of the void",
+    "id": 16,
+    "classes": "Artillery",
+    "difficulty": "Intermediate",
+    "role": "Support,Middle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "469"
+  },
+  {
+    "name": "Swain",
+    "description": "The noxian grand general",
+    "id": 17,
+    "classes": "Battlemage",
+    "difficulty": "Novice",
+    "role": "Support,Middle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "468"
+  },
+  {
+    "name": "Karma",
+    "description": "The enlightened one",
+    "id": 18,
+    "classes": "Burst Enchanter",
+    "difficulty": "Novice",
+    "role": "Jungle",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "467"
+  },
+  {
+    "name": "Zilean",
+    "description": "The chronokeeper",
+    "id": 19,
+    "classes": "Specialist",
+    "difficulty": "Intermediate",
+    "role": "Support",
+    "range": "Ranged",
+    "resourceType": "Mana",
+    "baseMana": "452"
+  },
+  {
+    "name": "Corki",
+    "description": "The daring bombardier",
+    "classes": "Marksman",
+    "difficulty": "Intermediate",
+    "role": "Middle",
+    "range": "Ranged",
+    "resourceType": "Flow",
+    "baseMana": "500",
+    "id": 1772929503388
+  }
+]

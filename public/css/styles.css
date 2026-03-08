@@ -1,0 +1,247 @@
+/* index.html */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f9f9f9;
+}
+
+h1 {
+  color: #333;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  margin-right: 5px;
+}
+
+button {
+  padding: 8px 12px;
+  background: #007acc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fa3;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+/* Navbar */
+.navbar {
+  background: #333;
+  padding: 0.5rem;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+
+/* Estilos para el catálogo */
+
+/* --- 1. VARIABLES  --- */
+:root {
+  --card-bg: #fdfcf8;
+  --accent-color: #42213D;      
+  --accent-hover: #6e5a35;
+  --border-color: #d4c9b0;      
+  --text-main: #42213D;         
+  --text-muted: #70685c;       
+  --transition: all 0.3s ease;
+  /* --- 2. LAYOUT --- */
+  body {
+    background-color: var(--bg-site);
+    color: var(--text-main);
+    font-family: 'Inter', -apple-system, sans-serif;
+    margin: 0;
+  }
+  
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* --- 3. ESTILOS DE LA TARJETA  --- */
+  .card {
+    background-color: var(--card-bg);
+    border: 1.5px solid var(--border-color); 
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: var(--transition);
+  }
+  
+  .card:hover {
+    background-color: #f7f4ed;
+    border-color: var(--accent-color);
+    box-shadow: inset 0 0 8px rgba(140, 115, 68, 0.15); 
+  }
+  
+  .card-title {
+    font-size: 1.5rem;
+    font-weight: 600;             
+    color: var(--text-main);      
+    margin: 0;
+    letter-spacing: -0.2px;
+  }
+  
+  .card-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+    font-style: italic;           
+    margin: 0;
+    flex-grow: 1;
+  }
+  
+  /* --- 4. BOTÓN  --- */
+  .btn-detail {
+    background-color: transparent;
+    color: var(--accent-color);
+    border: 1.5px solid var(--accent-color);
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    align-self: flex-start;
+  }
+  
+  .btn-detail:hover {
+    background-color: var(--accent-color);
+    color: #ffffff;
+  }
+  
+  .btn-detail:active {
+    background-color: var(--accent-hover);
+    transform: scale(0.98); 
+  }
+  
+  /* --- 5. MODAL  --- */
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.6); 
+    backdrop-filter: blur(4px);    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+  }
+  
+  .modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  .modal-content {
+    background: #ffffff;
+    width: 90%;
+    max-width: 450px;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    position: relative;
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #f1f5f9;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    color: var(--text-muted);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .modal-header h2 {
+    color: var(--accent-color);
+    margin: 0 0 8px 0;
+    font-size: 3rem;         
+    font-weight: 600;       
+    line-height: 1.1;       
+    letter-spacing: -1px;   
+  }
+  
+  .modal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+  }
+  
+  .modal-stat-item {
+    display: flex;
+    flex-direction: column;
+  }
+  
+
+  
+  .value {
+    font-size: 1rem;
+    color: var(--text-main);
+    font-weight: 500;
+  }
+
+  #modal-description {
+    color: var(--text-muted);
+    font-style: italic; 
+    margin: 0;
+  }
+
+  .label {
+    font-size: 1rem;            
+    color: var(--accent-color);  
+    font-weight: 700;
+    letter-spacing: 0.5px;       
+    margin-bottom: 2px;        
+  }

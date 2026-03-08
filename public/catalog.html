@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo</title>
+    <link rel="stylesheet" href="./css/styles.css">
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Gestión</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+      </ul>
+    </nav>
+
+    <h1>Catálogo de Items</h1>
+
+    <div id="catalog-grid" class="card-container">
+    </div>
+    <div id="modal-overlay" class="modal-overlay">
+      <div class="modal-content">
+        <button id="close-modal" class="close-btn">&times;</button>
+
+        <div class="modal-body">
+          <header class="modal-header">
+            <h2 id="modal-name">Nombre del Campeón</h2>
+            <p id="modal-description">Descripción breve aquí...</p>
+          </header>
+
+          <div class="modal-grid">
+            <div class="modal-stat-item">
+              <span class="label">Rol principal</span>
+              <span id="modal-role" class="value">-</span>
+            </div>
+            <div class="modal-stat-item">
+              <span class="label">Clase</span>
+              <span id="modal-class" class="value">-</span>
+            </div>
+            <div class="modal-stat-item">
+              <span class="label">Rango</span>
+              <span id="modal-range" class="value">-</span>
+            </div>
+            <div class="modal-stat-item">
+              <span class="label">Dificultad</span>
+              <span id="modal-difficulty" class="value">-</span>
+            </div>
+            <div class="modal-stat-item">
+              <span class="label">Recurso</span>
+              <span id="modal-resource" class="value">-</span>
+            </div>
+            <div class="modal-stat-item">
+              <span class="label">Maná Base</span>
+              <span id="modal-mana" class="value">-</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/catalog.js"></script>
+  </body>
+</html>
